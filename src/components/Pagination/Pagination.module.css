@@ -1,0 +1,52 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.pageList {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pageItem {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dots {
+  color: #6f8093;
+}
+
+.navButton,
+.pageButton,
+.activePage {
+  min-width: 2.15rem;
+  height: 2.15rem;
+  padding: 0 0.5rem;
+  border: 1px solid #c9d4e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #2f4359;
+  cursor: pointer;
+}
+
+.activePage {
+  background: #2673d9;
+  border-color: #2673d9;
+  color: #ffffff;
+}
+
+.navButton:disabled,
+.pageButton:disabled,
+.activePage:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

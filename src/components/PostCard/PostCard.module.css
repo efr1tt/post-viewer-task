@@ -1,0 +1,46 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #d9e0e8;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 6px 16px rgba(16, 39, 68, 0.06);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  color: #1e2b39;
+  text-transform: capitalize;
+}
+
+.body {
+  margin: 0;
+  color: #42566d;
+  line-height: 1.5;
+}
+
+.button {
+  align-self: flex-start;
+  margin-top: auto;
+  border: 1px solid #2673d9;
+  background: #2673d9;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.5rem 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.button:hover {
+  background: #1d5caf;
+  border-color: #1d5caf;
+}
+
+.button:focus-visible {
+  outline: 3px solid #8ab7f3;
+  outline-offset: 2px;
+}
